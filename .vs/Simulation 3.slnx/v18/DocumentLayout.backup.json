@@ -1,0 +1,632 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\Simulation 3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|c:\\users\\user\\source\\repos\\simulation 3\\simulation 3\\utilities\\fileuploadextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|solutionrelative:simulation 3\\utilities\\fileuploadextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|c:\\users\\user\\source\\repos\\simulation 3\\simulation 3\\areas\\admin\\controllers\\membercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|solutionrelative:simulation 3\\areas\\admin\\controllers\\membercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|c:\\users\\user\\source\\repos\\simulation 3\\simulation 3\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|solutionrelative:simulation 3\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|c:\\users\\user\\source\\repos\\simulation 3\\simulation 3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|solutionrelative:simulation 3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|c:\\users\\user\\source\\repos\\simulation 3\\simulation 3\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|solutionrelative:simulation 3\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|c:\\users\\user\\source\\repos\\simulation 3\\simulation 3\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|solutionrelative:simulation 3\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|c:\\users\\user\\source\\repos\\simulation 3\\simulation 3\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|solutionrelative:simulation 3\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|c:\\users\\user\\source\\repos\\simulation 3\\simulation 3\\viewmodels\\account\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|solutionrelative:simulation 3\\viewmodels\\account\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|c:\\users\\user\\source\\repos\\simulation 3\\simulation 3\\viewmodels\\account\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|solutionrelative:simulation 3\\viewmodels\\account\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|c:\\users\\user\\source\\repos\\simulation 3\\simulation 3\\areas\\admin\\views\\member\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|solutionrelative:simulation 3\\areas\\admin\\views\\member\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|c:\\users\\user\\source\\repos\\simulation 3\\simulation 3\\areas\\admin\\views\\member\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|solutionrelative:simulation 3\\areas\\admin\\views\\member\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|c:\\users\\user\\source\\repos\\simulation 3\\simulation 3\\areas\\admin\\views\\member\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|solutionrelative:simulation 3\\areas\\admin\\views\\member\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|c:\\users\\user\\source\\repos\\simulation 3\\simulation 3\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|solutionrelative:simulation 3\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|c:\\users\\user\\source\\repos\\simulation 3\\simulation 3\\areas\\admin\\controllers\\positioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|solutionrelative:simulation 3\\areas\\admin\\controllers\\positioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|c:\\users\\user\\source\\repos\\simulation 3\\simulation 3\\models\\member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|solutionrelative:simulation 3\\models\\member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|c:\\users\\user\\source\\repos\\simulation 3\\simulation 3\\models\\position.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|solutionrelative:simulation 3\\models\\position.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|c:\\users\\user\\source\\repos\\simulation 3\\simulation 3\\areas\\admin\\viewmodels\\position\\createpositionvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|solutionrelative:simulation 3\\areas\\admin\\viewmodels\\position\\createpositionvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|c:\\users\\user\\source\\repos\\simulation 3\\simulation 3\\areas\\admin\\viewmodels\\member\\updatemembervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|solutionrelative:simulation 3\\areas\\admin\\viewmodels\\member\\updatemembervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|c:\\users\\user\\source\\repos\\simulation 3\\simulation 3\\areas\\admin\\viewmodels\\member\\createmembervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|solutionrelative:simulation 3\\areas\\admin\\viewmodels\\member\\createmembervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|c:\\users\\user\\source\\repos\\simulation 3\\simulation 3\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|solutionrelative:simulation 3\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|c:\\users\\user\\source\\repos\\simulation 3\\simulation 3\\areas\\admin\\views\\position\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|solutionrelative:simulation 3\\areas\\admin\\views\\position\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|c:\\users\\user\\source\\repos\\simulation 3\\simulation 3\\areas\\admin\\views\\position\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|solutionrelative:simulation 3\\areas\\admin\\views\\position\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|c:\\users\\user\\source\\repos\\simulation 3\\simulation 3\\areas\\admin\\views\\position\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|solutionrelative:simulation 3\\areas\\admin\\views\\position\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|c:\\users\\user\\source\\repos\\simulation 3\\simulation 3\\areas\\admin\\viewmodels\\position\\updatepositionvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|solutionrelative:simulation 3\\areas\\admin\\viewmodels\\position\\updatepositionvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|c:\\users\\user\\source\\repos\\simulation 3\\simulation 3\\areas\\admin\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|solutionrelative:simulation 3\\areas\\admin\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|c:\\users\\user\\source\\repos\\simulation 3\\simulation 3\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|solutionrelative:simulation 3\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|c:\\users\\user\\source\\repos\\simulation 3\\simulation 3\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|solutionrelative:simulation 3\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|c:\\users\\user\\source\\repos\\simulation 3\\simulation 3\\views\\home\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|solutionrelative:simulation 3\\views\\home\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|c:\\users\\user\\source\\repos\\simulation 3\\simulation 3\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|solutionrelative:simulation 3\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|c:\\users\\user\\source\\repos\\simulation 3\\simulation 3\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|solutionrelative:simulation 3\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|c:\\users\\user\\source\\repos\\simulation 3\\simulation 3\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|solutionrelative:simulation 3\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Migrations\\20260602185613_db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Simulation 3\\Migrations\\20260602185613_db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|c:\\users\\user\\source\\repos\\simulation 3\\simulation 3\\models\\base\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|solutionrelative:simulation 3\\models\\base\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|c:\\users\\user\\source\\repos\\simulation 3\\simulation 3\\dal\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|solutionrelative:simulation 3\\dal\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|c:\\users\\user\\source\\repos\\simulation 3\\simulation 3\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|solutionrelative:simulation 3\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|c:\\users\\user\\source\\repos\\simulation 3\\simulation 3\\models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CDE72CD-12BE-B2A3-5F13-60FB50F79798}|Simulation 3\\Simulation 3.csproj|solutionrelative:simulation 3\\models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "Simulation 3\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "Simulation 3\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-02T19:42:34.251Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "Simulation 3\\Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "Simulation 3\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-02T19:42:19.436Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Simulation 3\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Simulation 3\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAAADIAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T19:37:44.423Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Simulation 3\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Simulation 3\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-02T18:48:06.095Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Program.cs",
+              "RelativeDocumentMoniker": "Simulation 3\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Program.cs",
+              "RelativeToolTip": "Simulation 3\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T18:18:18.238Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MemberController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Areas\\Admin\\Controllers\\MemberController.cs",
+              "RelativeDocumentMoniker": "Simulation 3\\Areas\\Admin\\Controllers\\MemberController.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Areas\\Admin\\Controllers\\MemberController.cs*",
+              "RelativeToolTip": "Simulation 3\\Areas\\Admin\\Controllers\\MemberController.cs*",
+              "ViewState": "AgIAADsAAAAAAAAAAAAewEYAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T19:07:08.746Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FileUploadExtension.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Utilities\\FileUploadExtension.cs",
+              "RelativeDocumentMoniker": "Simulation 3\\Utilities\\FileUploadExtension.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Utilities\\FileUploadExtension.cs*",
+              "RelativeToolTip": "Simulation 3\\Utilities\\FileUploadExtension.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T18:46:22.311Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LoginVm.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\ViewModels\\Account\\LoginVm.cs",
+              "RelativeDocumentMoniker": "Simulation 3\\ViewModels\\Account\\LoginVm.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\ViewModels\\Account\\LoginVm.cs",
+              "RelativeToolTip": "Simulation 3\\ViewModels\\Account\\LoginVm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T19:38:51.829Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RegisterVm.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\ViewModels\\Account\\RegisterVm.cs",
+              "RelativeDocumentMoniker": "Simulation 3\\ViewModels\\Account\\RegisterVm.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\ViewModels\\Account\\RegisterVm.cs",
+              "RelativeToolTip": "Simulation 3\\ViewModels\\Account\\RegisterVm.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAuwB4AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T19:39:22.16Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Areas\\Admin\\Views\\Member\\Create.cshtml",
+              "RelativeDocumentMoniker": "Simulation 3\\Areas\\Admin\\Views\\Member\\Create.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Areas\\Admin\\Views\\Member\\Create.cshtml",
+              "RelativeToolTip": "Simulation 3\\Areas\\Admin\\Views\\Member\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-02T19:08:03.276Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Areas\\Admin\\Views\\Member\\Index.cshtml",
+              "RelativeDocumentMoniker": "Simulation 3\\Areas\\Admin\\Views\\Member\\Index.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Areas\\Admin\\Views\\Member\\Index.cshtml",
+              "RelativeToolTip": "Simulation 3\\Areas\\Admin\\Views\\Member\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAB3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-02T19:07:45.652Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Simulation 3\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Simulation 3\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-02T19:10:41.126Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Areas\\Admin\\Views\\Member\\Update.cshtml",
+              "RelativeDocumentMoniker": "Simulation 3\\Areas\\Admin\\Views\\Member\\Update.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Areas\\Admin\\Views\\Member\\Update.cshtml",
+              "RelativeToolTip": "Simulation 3\\Areas\\Admin\\Views\\Member\\Update.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-02T19:08:30.871Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PositionController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Areas\\Admin\\Controllers\\PositionController.cs",
+              "RelativeDocumentMoniker": "Simulation 3\\Areas\\Admin\\Controllers\\PositionController.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Areas\\Admin\\Controllers\\PositionController.cs",
+              "RelativeToolTip": "Simulation 3\\Areas\\Admin\\Controllers\\PositionController.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAmwAkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T19:07:24.841Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Member.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Models\\Member.cs",
+              "RelativeDocumentMoniker": "Simulation 3\\Models\\Member.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Models\\Member.cs",
+              "RelativeToolTip": "Simulation 3\\Models\\Member.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T18:39:09.536Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Position.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Models\\Position.cs",
+              "RelativeDocumentMoniker": "Simulation 3\\Models\\Position.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Models\\Position.cs",
+              "RelativeToolTip": "Simulation 3\\Models\\Position.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T18:39:25.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CreatePositionVm.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Areas\\Admin\\ViewModels\\Position\\CreatePositionVm.cs",
+              "RelativeDocumentMoniker": "Simulation 3\\Areas\\Admin\\ViewModels\\Position\\CreatePositionVm.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Areas\\Admin\\ViewModels\\Position\\CreatePositionVm.cs",
+              "RelativeToolTip": "Simulation 3\\Areas\\Admin\\ViewModels\\Position\\CreatePositionVm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T19:10:01.783Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UpdateMemberVm.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Areas\\Admin\\ViewModels\\Member\\UpdateMemberVm.cs",
+              "RelativeDocumentMoniker": "Simulation 3\\Areas\\Admin\\ViewModels\\Member\\UpdateMemberVm.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Areas\\Admin\\ViewModels\\Member\\UpdateMemberVm.cs",
+              "RelativeToolTip": "Simulation 3\\Areas\\Admin\\ViewModels\\Member\\UpdateMemberVm.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA0wBoAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T19:24:12.423Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CreateMemberVm.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Areas\\Admin\\ViewModels\\Member\\CreateMemberVm.cs",
+              "RelativeDocumentMoniker": "Simulation 3\\Areas\\Admin\\ViewModels\\Member\\CreateMemberVm.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Areas\\Admin\\ViewModels\\Member\\CreateMemberVm.cs",
+              "RelativeToolTip": "Simulation 3\\Areas\\Admin\\ViewModels\\Member\\CreateMemberVm.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAIwBIAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T19:24:00.739Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Areas\\Admin\\Views\\Position\\Update.cshtml",
+              "RelativeDocumentMoniker": "Simulation 3\\Areas\\Admin\\Views\\Position\\Update.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Areas\\Admin\\Views\\Position\\Update.cshtml",
+              "RelativeToolTip": "Simulation 3\\Areas\\Admin\\Views\\Position\\Update.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-02T19:08:19.851Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Areas\\Admin\\Views\\Position\\Index.cshtml",
+              "RelativeDocumentMoniker": "Simulation 3\\Areas\\Admin\\Views\\Position\\Index.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Areas\\Admin\\Views\\Position\\Index.cshtml",
+              "RelativeToolTip": "Simulation 3\\Areas\\Admin\\Views\\Position\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-02T19:07:37.01Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Areas\\Admin\\Views\\Position\\Create.cshtml",
+              "RelativeDocumentMoniker": "Simulation 3\\Areas\\Admin\\Views\\Position\\Create.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Areas\\Admin\\Views\\Position\\Create.cshtml",
+              "RelativeToolTip": "Simulation 3\\Areas\\Admin\\Views\\Position\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-02T19:08:49.128Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "Simulation 3\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "Simulation 3\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T19:06:56.083Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "UpdatePositionVm.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Areas\\Admin\\ViewModels\\Position\\UpdatePositionVm.cs",
+              "RelativeDocumentMoniker": "Simulation 3\\Areas\\Admin\\ViewModels\\Position\\UpdatePositionVm.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Areas\\Admin\\ViewModels\\Position\\UpdatePositionVm.cs",
+              "RelativeToolTip": "Simulation 3\\Areas\\Admin\\ViewModels\\Position\\UpdatePositionVm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T19:10:15.175Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "_AdminLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeDocumentMoniker": "Simulation 3\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeToolTip": "Simulation 3\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-02T19:12:38.408Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Simulation 3\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Simulation 3\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-02T19:10:52.842Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "Simulation 3\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "Simulation 3\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-02T19:07:54.469Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Views\\Home\\Details.cshtml",
+              "RelativeDocumentMoniker": "Simulation 3\\Views\\Home\\Details.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Views\\Home\\Details.cshtml",
+              "RelativeToolTip": "Simulation 3\\Views\\Home\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-02T19:03:52.591Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "20260602185613_db.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Migrations\\20260602185613_db.cs",
+              "RelativeDocumentMoniker": "Simulation 3\\Migrations\\20260602185613_db.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Migrations\\20260602185613_db.cs",
+              "RelativeToolTip": "Simulation 3\\Migrations\\20260602185613_db.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T18:56:15.404Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Simulation 3\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Simulation 3\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAACkAAAAAAAAAAAAAADUAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-02T18:47:13.807Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\DAL\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Simulation 3\\DAL\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\DAL\\AppDbContext.cs",
+              "RelativeToolTip": "Simulation 3\\DAL\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T18:41:19.427Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Simulation 3\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Simulation 3\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAAAG4AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-02T18:37:26.397Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Simulation 3\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Simulation 3\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAWwBcAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T18:37:15.098Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Simulation 3\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Simulation 3\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-02T18:48:21.346Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Models\\Base\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "Simulation 3\\Models\\Base\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Models\\Base\\BaseEntity.cs",
+              "RelativeToolTip": "Simulation 3\\Models\\Base\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T18:37:56.176Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "AppUser.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Models\\AppUser.cs",
+              "RelativeDocumentMoniker": "Simulation 3\\Models\\AppUser.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Simulation 3\\Simulation 3\\Models\\AppUser.cs",
+              "RelativeToolTip": "Simulation 3\\Models\\AppUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T18:42:09.927Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

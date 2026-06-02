@@ -1,0 +1,65 @@
+﻿@model List<Member>
+
+<div>
+    <div class="mb-3">
+        <a class="btn btn-primary" asp-controller="Member" asp-action="Create">Create</a>
+    </div>
+
+    <table class="table table-bordered">
+        <thead>
+            <tr>
+                <th scope="col">#</th>
+                <th scope="col">Name</th>
+                <th scope="col">Surname</th>
+                <th scope="col">Description</th>
+                <th scope="col">Position</th>
+                <th scope="col">Image</th>
+                <th scope="col">Status</th>
+                <th colspan="2">Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (Member member in Model)
+            {
+                <tr>
+                    <th scope="row">@member.Id</th>
+                    <td>@member.Name</td>
+                    <td>@member.Surname</td>
+                    <td>@member.Description</td>
+                    <td>@member.Position?.Name</td>
+                    <td>
+                        <img style="width:90px; height:90px; object-fit:cover;" src="~/uploads/members/@member.ImageUrl" alt="Member Image" />
+                    </td>
+                    <td>
+                        @if (!member.IsDeleted)
+                        {
+                            <span class="text-success">Active</span>
+                        }
+                        else
+                        {
+                            <span class="text-danger">Inactive</span>
+                        }
+                    </td>
+                    <td>
+                        <div class="d-flex gap-2">
+                            <a asp-action="Update" asp-route-id="@member.Id" class="btn btn-warning">Update</a>
+
+                            @if (!member.IsDeleted)
+                            {
+                                <form asp-controller="Member" asp-action="Delete" asp-route-id="@member.Id" method="post" style="display:inline;">
+                                    <button type="submit" class="btn btn-danger">Delete</button>
+                                </form>
+                            }
+                            else
+                            {
+                                <form asp-controller="Member" asp-action="Restore" asp-route-id="@member.Id" method="post" style="display:inline;">
+                                    <button type="submit" class="btn btn-success">Restore</button>
+                                </form>
+                            }
+                        </div>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>
