@@ -251,11 +251,7 @@ namespace Simulation_3.Migrations
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
-                    b.Property<string>("PositionId")
-                        .IsRequired()
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<int>("PositionId1")
+                    b.Property<int>("PositionId")
                         .HasColumnType("int");
 
                     b.Property<string>("Surname")
@@ -264,7 +260,7 @@ namespace Simulation_3.Migrations
 
                     b.HasKey("Id");
 
-                    b.HasIndex("PositionId1");
+                    b.HasIndex("PositionId");
 
                     b.ToTable("Members");
                 });
@@ -344,7 +340,7 @@ namespace Simulation_3.Migrations
                 {
                     b.HasOne("Simulation_3.Models.Position", "Position")
                         .WithMany("Members")
-                        .HasForeignKey("PositionId1")
+                        .HasForeignKey("PositionId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 

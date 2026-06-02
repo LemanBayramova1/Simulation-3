@@ -1878,6 +1878,10 @@ wwwroot\admin\vendor\jquery\jquery.min.map
 wwwroot\admin\vendor\jquery\jquery.slim.js
 wwwroot\admin\vendor\jquery\jquery.slim.min.js
 wwwroot\admin\vendor\jquery\jquery.slim.min.map
+wwwroot\uploads\members\a47d2895-b703-4ff5-989e-9dc8ccfc1900_qinru-xie-Oa8I-5-PT1A-unsplash.jpg
+wwwroot\uploads\members\171d6c04-270b-4b8c-9887-3a6f613247a0_qinru-xie-Oa8I-5-PT1A-unsplash.jpg
+wwwroot\uploads\members\b844e192-8b5b-47a5-ba0d-af444597eff5_qinru-xie-Oa8I-5-PT1A-unsplash.jpg
+wwwroot\uploads\members\c3a3f425-d3ed-4f67-b8b9-32b851dee8ff_qinru-xie-Oa8I-5-PT1A-unsplash.jpg
 C:\Users\User\source\repos\Simulation 3\Simulation 3\wwwroot\assets\css\animate.min.css
 C:\Users\User\source\repos\Simulation 3\Simulation 3\wwwroot\assets\css\bootstrap.min.css
 C:\Users\User\source\repos\Simulation 3\Simulation 3\wwwroot\assets\css\font-awesome.min.css
